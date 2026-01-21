@@ -1,0 +1,4 @@
+# Claude技能依赖
+# 安装：pip install -r requirements.txt
+typing-extensions>=4.0.0
+pathlib2>=2.3.0
